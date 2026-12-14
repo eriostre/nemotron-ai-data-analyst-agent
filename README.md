@@ -1,6 +1,6 @@
 # AI Data Analyst Agent Using NVIDIA Nemotron
 
-<img width="844" height="377" alt="image" src="[https://github.com/eriostre/nemotron-ai-data-analyst-agent/blob/main/captures/Recording%202026-12-14%20164148.gif]" />
+<img width="844" height="377" alt="image" src="https://github.com/eriostre/nemotron-ai-data-analyst-agent/blob/main/captures/Recording%202026-12-14%20164148.gif" />
 
 ## Project Overview
 
