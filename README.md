@@ -1,5 +1,7 @@
 # AI Data Analyst Agent Using NVIDIA Nemotron
 
+<img width="844" height="377" alt="image" src="[https://github.com/eriostre/nemotron-ai-data-analyst-agent/blob/main/captures/Recording%202026-12-14%20164148.gif?raw=true]" />
+
 ## Project Overview
 
 An agentic AI application that enables users to analyse sales data through natural language queries. The system leverages NVIDIA Nemotron to autonomously select and execute analytical Python functions, interpret results and generate business insights.
